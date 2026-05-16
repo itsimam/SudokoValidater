@@ -1,0 +1,30 @@
+Odd-Even Sorting (oes) - COMP2006 Assignment
+Curtin University - School of Electrical Engineering, Computing and Mathematical Science
+
+Name: Imam Hasan
+StudentID: 21280896 
+
+Description:
+
+This program simulates the Odd-Even Sorting algorithm using two threads (T1 and T2) to sort an array of integers. The algorithm alternates between comparing even-indexed pairs (T1) and odd-indexed pairs (T2) until the array is sorted.
+
+Key Features:
+
+- Multi-threaded sorting using pthread.
+-Synchronization via pthread_cond_wait() and pthread_cond_signal().
+-Shared variables (swap, repetition) with mutual exclusion.
+-Input from a file (ToSort) containing up to 200 integers.
+
+How to Run/Compile program :-
+
+1. Ensure you have gcc and make installed. 
+	sudo apt install build-essential
+	
+2. Open the terminal in the directory.
+
+3. Run makefile in the terminal.
+	make
+
+4. Run the execuetable file.
+	./oes ToSort
+	
